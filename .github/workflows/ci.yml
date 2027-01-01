@@ -9,6 +9,9 @@ on:
   schedule:
   - cron: '0 22 * * *'
 
+permissions:
+  contents: read
+
 env:
   RUST_BACKTRACE: 1
   # Some of the bindgen tests generate "deref-nullptr" warnings, see https://github.com/rust-lang/rust-bindgen/issues/1651
